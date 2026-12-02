@@ -40,6 +40,16 @@
 - 「Live2D」「Cubism」は株式会社Live2Dの商標／製品名である。本プロジェクトは同社と無関係であり、名称は形式の説明のためにのみ用いる。
 - `.moc3` 形式のモデルを商用公開する場合は、株式会社Live2Dのライセンス条件（Live2D Proprietary Software の利用条件等）が別途適用される。公開前に必ず公式条件を確認する。
 
+## 9. PachiPakuGen
+- 出典：https://github.com/kazuya-bros/PachiPakuGen
+- MIT License。
+- 役割・転用設計：表情素材7枚セット（eyes-closed／mouth-closed／mouth-a・i・u・e・o）を立ち絵とまとめて See-through へ渡す構成、See-through を検証済みコミットで固定して自動セットアップする方式、「抽出ガチャ」（Seed を変えた分解結果から選ぶ best-of-N の先行例）、RIFE による中間フレーム補間。
+
+## 10. PNGAL
+- 出典：https://github.com/1mm-module/PNGAL
+- PNGAL 本体は Apache License 2.0（著作権表示は同リポジトリの NOTICE を参照）。同梱ワークフロー・第三者ライブラリ・使用者が配置するモデルにはそれぞれのライセンスが適用される。
+- 役割・転用設計：マスク指定（目・口）による顔差分生成（Qwen系モデル、ComfyUI経由）、生成した差分を一覧で確認して選ぶ候補選択UI、端点名規約（eye_open／eye_close／mouth_open／mouth_close）。
+
 ## 記録の更新ルール
 - 新しい先行技術を採用したら、採用前に本ファイルへ出典・ライセンス・役割を追記する。
 - 取得した一次ソースのコミットハッシュは開発記録（SOURCES_MANIFEST.md）に保持し、どの版を参考にしたかを追跡可能にする。
